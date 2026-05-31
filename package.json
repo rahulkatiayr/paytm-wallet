@@ -10,6 +10,8 @@
   },
   "devDependencies": {
     "prettier": "^3.7.4",
+    "prisma": "^7.5.0",
+    "tsx": "^4.21.0",
     "turbo": "^2.8.16",
     "typescript": "5.9.2"
   },
@@ -20,5 +22,9 @@
   "workspaces": [
     "apps/*",
     "packages/*"
-  ]
+  ],
+  "dependencies": {
+    "@prisma/client": "^7.5.0",
+    "dotenv": "^17.3.1"
+  }
 }
